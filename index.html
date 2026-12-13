@@ -172,8 +172,7 @@
     <div class="page-title"><div class="eyebrow">EXPLORE MIRJE</div><h1>부스 안내</h1><p>12:00 – 14:00 · 학급 부스는 3학년 건물, 동아리 부스는 본관입니다.</p></div>
     <div class="tabs" role="tablist">
       <button class="tab active" data-booth-tab="all" onclick="setBoothTab('all')">전체</button>
-      <button class="tab" data-booth-tab="class" onclick="setBoothTab('class')">학급</button>
-      <button class="tab" data-booth-tab="student" onclick="setBoothTab('student')">학생자치회</button>
+      <button class="tab" data-booth-tab="school" onclick="setBoothTab('school')">학급·학생자치회</button>
       <button class="tab" data-booth-tab="univ" onclick="setBoothTab('univ')">대학 진로체험</button>
       <button class="tab" data-booth-tab="club" onclick="setBoothTab('club')">동아리</button>
     </div>
@@ -187,8 +186,8 @@
 
     <h2 class="subhead">프로그램 1 · 장기자랑 (14:20 – 14:40)</h2>
     <div class="stage">
-      <article class="act"><div class="t">1</div><div><h4>크리스마스니까</h4><p>10504 김윤우 · 10510 박은성 · 10520 정서우 · 10524 한예담</p></div><span class="dur">노래</span></article>
-      <article class="act"><div class="t">2</div><div><h4>비트박스</h4><p>10408 박재빈</p></div><span class="dur">비트박스</span></article>
+      <article class="act"><div class="t">1</div><div><h4>크리스마스니까</h4><p>김윤우 · 박은성 · 정서우 · 한예담</p></div><span class="dur">노래</span></article>
+      <article class="act"><div class="t">2</div><div><h4>비트박스</h4><p>박재빈</p></div><span class="dur">비트박스</span></article>
     </div>
     <div class="location-note">막간에는 퀴즈쇼와 미니게임이 이어집니다. 정답자와 게임 성공자에게 문화상품권 5천원권을 드려요.</div>
 
@@ -332,7 +331,8 @@ function setBoothTab(tab){
 }
 function renderBooths(){
   const q=(document.getElementById('boothSearch')?.value||'').trim().toLowerCase();
-  const filtered=booths.filter(b=>(currentBoothTab==='all'||b.type===currentBoothTab)&&[b.name,b.activity,b.location,b.host].join(' ').toLowerCase().includes(q));
+  const matchTab=b=>currentBoothTab==='all'||(currentBoothTab==='school'?(b.type==='class'||b.type==='student'):b.type===currentBoothTab);
+  const filtered=booths.filter(b=>matchTab(b)&&[b.name,b.activity,b.location,b.host].join(' ').toLowerCase().includes(q));
   document.getElementById('boothCount').textContent=filtered.length+'개 부스';
   const grid=document.getElementById('boothGrid');
   grid.innerHTML='';
