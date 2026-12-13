@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#741f27" />
+<meta name="description" content="2026학년도 제26회 전일고등학교 미르제 in X-MAS PREVIEW — 2026년 12월 23일 (수) 12:00~17:30" />
+<title>제26회 미르제 | 전일고등학교 축제 안내</title>
+<style>
+  :root{--wine:#76232b;--wine2:#952f38;--wine3:#4c171d;--gold:#d9b66a;--cream:#fff8eb;--paper:#fffdf8;--ink:#2f2422;--muted:#7d6d68;--line:#eadcc9;--soft:#f6eee3;--green:#345b45;--shadow:0 16px 40px rgba(60,25,25,.12)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#f5efe7;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.55}
+  button,input{font:inherit}
+  button{cursor:pointer}
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(76,23,29,.96);backdrop-filter:blur(10px);color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+  .topbar-inner{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:11px;border:0;background:none;color:white;text-align:left;padding:0}
+  .brand-mark{width:38px;height:38px;border:1px solid rgba(217,182,106,.8);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:19px}
+  .brand strong{display:block;font-family:Georgia,serif;letter-spacing:2px;font-size:17px}
+  .brand small{display:block;color:#e7d6c1;font-size:10px;letter-spacing:1.5px}
+  .nav{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+  .nav button{background:transparent;border:1px solid transparent;color:#f8e9d5;padding:8px 12px;border-radius:999px;font-size:13px}
+  .nav button:hover,.nav button.active{border-color:rgba(217,182,106,.65);background:rgba(255,255,255,.1);color:#fff}
+  .wrap{max-width:1120px;margin:auto;padding:26px 22px 60px}
+  .hero{position:relative;overflow:hidden;isolation:isolate;background-color:#4e171e;background-image:radial-gradient(circle at 78% 42%,rgba(217,182,106,.30) 0%,rgba(217,182,106,0) 46%),linear-gradient(115deg,rgba(38,8,13,.94) 0%,rgba(64,15,22,.86) 46%,rgba(88,26,34,.55) 100%);color:#fff;border-radius:26px;padding:clamp(30px,6vw,68px);min-height:390px;box-shadow:var(--shadow)}
+  .hero>*:not(.snowfall):not(.hero-art){position:relative;z-index:2}
+  .hero-art{position:absolute;right:-40px;top:50%;transform:translateY(-50%);width:min(46%,380px);opacity:.22;pointer-events:none;z-index:1}
+  .snowfall{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.78;background-image:radial-gradient(2px 2px at 20px 30px,rgba(255,255,255,.95) 99%,transparent 100%),radial-gradient(2px 2px at 90px 80px,rgba(255,255,255,.82) 99%,transparent 100%),radial-gradient(1.5px 1.5px at 160px 40px,rgba(255,255,255,.9) 99%,transparent 100%),radial-gradient(2.5px 2.5px at 230px 120px,rgba(255,255,255,.8) 99%,transparent 100%),radial-gradient(1.5px 1.5px at 300px 20px,rgba(255,255,255,.85) 99%,transparent 100%);background-size:340px 180px;animation:snowfall 13s linear infinite}
+  .snowfall:before,.snowfall:after{content:"";position:absolute;inset:-100% 0 0;background-image:radial-gradient(2px 2px at 45px 55px,rgba(255,255,255,.8) 99%,transparent 100%),radial-gradient(3px 3px at 130px 125px,rgba(255,255,255,.72) 99%,transparent 100%),radial-gradient(1px 1px at 215px 25px,rgba(255,255,255,.9) 99%,transparent 100%),radial-gradient(2px 2px at 290px 90px,rgba(255,255,255,.75) 99%,transparent 100%);background-size:320px 190px;animation:snowfall 19s linear infinite}
+  .snowfall:after{opacity:.55;transform:scale(1.2);animation-duration:25s;animation-delay:-8s}
+  @keyframes snowfall{from{transform:translateY(-12%)}to{transform:translateY(48%)}}
+  .eyebrow{color:#e8c982;font-size:12px;letter-spacing:2px;font-weight:700}
+  .hero h1{font-family:Georgia,"Noto Serif KR",serif;font-size:clamp(44px,8vw,82px);line-height:.98;letter-spacing:1px;margin:17px 0 12px;text-shadow:0 3px 18px rgba(0,0,0,.38)}
+  .hero h1 span{display:block;color:#f1dba9;font-style:italic;font-size:.34em;letter-spacing:2px;margin-bottom:12px;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .hero p{margin:0;color:#fff4e8;font-size:16px;max-width:560px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+  .hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .pill{border:1px solid rgba(255,231,192,.35);background:rgba(255,255,255,.08);padding:8px 13px;border-radius:999px;font-size:12px;color:#fff4e2}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .btn{border:0;border-radius:999px;padding:12px 18px;font-weight:700;transition:.18s transform,.18s background}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:#3d2020}.btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+  .countdown{display:flex;gap:9px;margin-top:24px;flex-wrap:wrap;align-items:center}
+  .cd-box{min-width:66px;text-align:center;border:1px solid rgba(255,231,192,.28);background:rgba(255,255,255,.07);border-radius:14px;padding:9px 12px}
+  .cd-box b{display:block;font-family:Georgia,serif;font-size:23px;color:#ffeec6;font-variant-numeric:tabular-nums;line-height:1.15}
+  .cd-box span{font-size:10px;letter-spacing:1.5px;color:#e3cfae}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:42px 0 17px}
+  .section-head h2{margin:0;font-family:Georgia,"Noto Serif KR",serif;font-size:30px;color:var(--wine3)}
+  .section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+  .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .quick-card{border:1px solid var(--line);background:var(--paper);border-radius:18px;padding:22px;text-align:left;box-shadow:0 5px 18px rgba(65,30,20,.04);min-height:145px;transition:.2s}
+  .quick-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5b77b}
+  .quick-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#f5ead8;font-size:22px;margin-bottom:13px}
+  .quick-card strong{display:block;font-size:17px;color:var(--wine3)}.quick-card span:last-child{display:block;color:var(--muted);font-size:12px;margin-top:5px}
+  .notice-strip{margin-top:18px;background:#f2e7d8;border:1px solid #e7d6c0;border-radius:16px;padding:15px 18px;color:#624b3c;font-size:13px;display:flex;gap:10px;align-items:flex-start}
+  .notice-strip strong{color:var(--wine3)}
+  .page{display:none;animation:fade .22s ease}.page.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+  .page-title{background:linear-gradient(120deg,#fffaf1,#f3e8d9);border:1px solid var(--line);border-radius:20px;padding:25px 28px;margin-bottom:22px}
+  .page-title .eyebrow{color:#9c7132}.page-title h1{margin:5px 0 3px;font-family:Georgia,"Noto Serif KR",serif;color:var(--wine3);font-size:34px}.page-title p{margin:0;color:var(--muted);font-size:14px}
+  .back-home{border:0;background:none;color:var(--wine);font-weight:700;padding:0;margin-bottom:14px}
+  .timeline{display:grid;gap:11px}
+  .event{display:grid;grid-template-columns:132px 1fr;gap:17px;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:17px 20px;align-items:center}
+  .event-time{font-weight:800;color:var(--wine);font-variant-numeric:tabular-nums;font-size:14px}.event h3{margin:0 0 3px;font-size:16px}.event p{margin:0;color:var(--muted);font-size:13px}.event .place{font-size:11px;color:#98733e;margin-top:4px}
+  .event.key{border-color:#d5b77b;background:#fffbf2}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.tab{border:1px solid var(--line);background:#fffaf2;color:#72564b;border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700}.tab.active{background:var(--wine);border-color:var(--wine);color:#fff}
+  .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:210px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fffdf9;outline:none}.search:focus{border-color:#b98d48;box-shadow:0 0 0 3px rgba(217,182,106,.18)}
+  .booth-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.booth{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.booth-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.booth h3{margin:0;color:var(--wine3);font-size:17px}.tag{flex:none;background:#f3e8d8;color:#7c572d;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:800}.booth p{margin:10px 0;color:#655650;font-size:13px}.booth-location{display:flex;align-items:center;gap:6px;color:var(--wine);font-size:12px;font-weight:750}
+  .empty{padding:30px;text-align:center;color:var(--muted);background:#fffaf2;border:1px dashed var(--line);border-radius:15px;grid-column:1/-1}
+  .location-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.location-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.location-card h3{margin:0 0 10px;color:var(--wine);font-size:16px}.location-card ul{margin:0;padding-left:18px;color:#655650;font-size:13px}.location-card li{margin:6px 0}
+  .location-note{margin-top:16px;padding:15px;border-radius:14px;background:#f2e7d8;color:#665244;font-size:13px}
+  .guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.guide-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}.guide-card .num{font-family:Georgia,serif;color:#c09a5a;font-size:26px}.guide-card h3{margin:4px 0 7px;color:var(--wine3)}.guide-card p{margin:0;color:#6b5a53;font-size:13px}
+  .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.rule{background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:20px}.rule .symbol{font-size:26px}.rule h3{margin:8px 0;color:var(--wine3)}.rule ul{margin:0;padding-left:18px;color:#6b5a53;font-size:13px}.rule li{margin:6px 0}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:16px;background:var(--paper);margin-top:8px}
+  table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+  th,td{padding:11px 13px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+  th{background:#f6ecdd;color:var(--wine3);font-size:12px;white-space:nowrap}
+  tr:last-child td{border-bottom:0}
+  .stage{display:grid;gap:12px}
+  .act{display:grid;grid-template-columns:150px 1fr auto;gap:14px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:16px 19px}
+  .act .t{font-weight:800;color:var(--wine);font-size:13px;font-variant-numeric:tabular-nums}
+  .act h4{margin:0 0 3px;font-size:16px;color:var(--wine3)}.act p{margin:0;color:var(--muted);font-size:12.5px}
+  .act .dur{font-size:11px;color:#98733e;white-space:nowrap;font-weight:700}
+  .subhead{margin:28px 0 12px;font-family:Georgia,"Noto Serif KR",serif;color:var(--wine3);font-size:20px}
+  .footer{margin-top:42px;border-top:1px solid var(--line);padding:22px 0 0;color:#8a7971;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#3e2825;color:#fff;padding:11px 16px;border-radius:999px;font-size:12px;box-shadow:var(--shadow);display:none;z-index:50}
+  @media(max-width:760px){.topbar-inner{align-items:flex-start;flex-direction:column}.nav{justify-content:flex-start;width:100%;overflow:auto;flex-wrap:nowrap}.nav button{white-space:nowrap}.wrap{padding:16px 14px 40px}.hero{min-height:340px;padding:30px 24px}.hero-art{display:none}.quick-grid{grid-template-columns:repeat(2,1fr)}.quick-card{padding:17px;min-height:132px}.booth-grid,.location-groups,.guide-grid{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.event{grid-template-columns:1fr;gap:5px;padding:15px}.event-time{font-size:13px}.section-head h2{font-size:26px}.act{grid-template-columns:1fr;gap:6px}}
+  @media(max-width:390px){.quick-grid{grid-template-columns:1fr}.hero h1{font-size:44px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="brand" onclick="showPage('home')" aria-label="홈으로 이동">
+      <span class="brand-mark">雪</span><span><strong>미르제</strong><small>제26회 · 전일고등학교</small></span>
+    </button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <button class="active" data-page="home" onclick="showPage('home')">홈</button>
+      <button data-page="schedule" onclick="showPage('schedule')">행사 일정</button>
+      <button data-page="booths" onclick="showPage('booths')">부스 안내</button>
+      <button data-page="program" onclick="showPage('program')">공연</button>
+      <button data-page="locations" onclick="showPage('locations')">장소 안내</button>
+      <button data-page="notice" onclick="showPage('notice')">안전·유의사항</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+  <section id="home" class="page active">
+    <div class="hero">
+      <div class="snowfall" aria-hidden="true"></div>
+      <svg class="hero-art" viewBox="0 0 200 260" aria-hidden="true" fill="none" stroke="#ffe6b0" stroke-width="2.2" stroke-linecap="round">
+        <path d="M100 18 L100 232"/>
+        <path d="M100 40 L52 78 M100 40 L148 78"/>
+        <path d="M100 96 L40 146 M100 96 L160 146"/>
+        <path d="M100 158 L30 214 M100 158 L170 214"/>
+        <circle cx="100" cy="10" r="9" fill="#ffe6b0" stroke="none"/>
+        <circle cx="52" cy="82" r="4" fill="#ffe6b0" stroke="none"/>
+        <circle cx="148" cy="82" r="4" fill="#ffe6b0" stroke="none"/>
+        <circle cx="36" cy="150" r="4" fill="#ffe6b0" stroke="none"/>
+        <circle cx="164" cy="150" r="4" fill="#ffe6b0" stroke="none"/>
+        <circle cx="26" cy="218" r="4" fill="#ffe6b0" stroke="none"/>
+        <circle cx="174" cy="218" r="4" fill="#ffe6b0" stroke="none"/>
+        <circle cx="100" cy="236" r="5" fill="#ffe6b0" stroke="none"/>
+      </svg>
+      <div class="eyebrow">2026학년도 · 제26회 전일고등학교 축제</div>
+      <h1><span>미르제 in X-MAS PREVIEW</span>미르제</h1>
+      <p>12월의 크리스마스를 미리 만나는 하루.<br>체험 부스에서 공연까지, 전일고의 겨울을 함께 채워요.</p>
+      <div class="hero-meta">
+        <span class="pill">📅 2026년 12월 23일 (수)</span>
+        <span class="pill">📍 전일고등학교 교내 및 초암관</span>
+        <span class="pill">🕛 12:00 – 17:30</span>
+      </div>
+      <div class="countdown" id="countdown" aria-label="축제까지 남은 시간"></div>
+      <div class="hero-actions">
+        <button class="btn btn-gold" onclick="showPage('booths')">부스 둘러보기 →</button>
+        <button class="btn btn-outline" onclick="showPage('schedule')">행사 일정 확인</button>
+      </div>
+    </div>
+
+    <div class="section-head"><div><h2>한눈에 보기</h2><p>필요한 안내를 눌러 바로 확인하세요.</p></div></div>
+    <div class="quick-grid">
+      <button class="quick-card" onclick="showPage('schedule')"><span class="quick-icon">🕒</span><strong>행사 일정</strong><span>부스 운영부터 폐회식까지</span></button>
+      <button class="quick-card" onclick="showPage('booths')"><span class="quick-icon">🎪</span><strong>부스 안내</strong><span>학급·학생자치회·대학·동아리</span></button>
+      <button class="quick-card" onclick="showPage('program')"><span class="quick-icon">🎤</span><strong>공연</strong><span>장기자랑·복면가왕·찬조 공연</span></button>
+      <button class="quick-card" onclick="showPage('locations')"><span class="quick-icon">📍</span><strong>장소 안내</strong><span>건물별 부스 위치 확인</span></button>
+      <button class="quick-card" onclick="showPage('notice')"><span class="quick-icon">🛡️</span><strong>안전·유의사항</strong><span>출입 통제와 위험지역 안내</span></button>
+      <button class="quick-card" onclick="showPage('booths');setBoothTab('all')"><span class="quick-icon">🔎</span><strong>부스 검색</strong><span>이름·체험·장소로 찾기</span></button>
+    </div>
+
+    <div class="notice-strip"><span>🎟️</span><div><strong>스탬프 미션</strong><br>부스 중앙본부(수업분석실)에서 스탬프를 받고, 학급·학생자치회·대학·동아리 부스를 돌며 <b>7개 이상</b>을 모으면 크리스마스 간식 꾸러미를 드려요. (선착순 100명)</div></div>
+    <div class="notice-strip"><span>❄️</span><div><strong>안내</strong><br>이 페이지는 「2026학년도 제26회 미르제 운영계획서」를 바탕으로 만든 안내 페이지입니다. 행사 당일 운영 내용이나 장소가 변경될 수 있으니 현장 안내도 함께 확인해 주세요.</div></div>
+  </section>
+
+  <section id="schedule" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">FESTIVAL TIMELINE</div><h1>행사 일정</h1><p>2026년 12월 23일 (수) 12:00 – 17:30 · 전일고등학교 교내 및 초암관</p></div>
+    <div class="timeline">
+      <article class="event"><div class="event-time">11:30 –</div><div><h3>중식</h3><p>급식 시작 시간이 평소보다 앞당겨집니다.</p><div class="place">급식실</div></div></article>
+      <article class="event key"><div class="event-time">12:00 – 14:00</div><div><h3>부스 운영</h3><p>학급·학생자치회·동아리·대학 부스 운영 · 스탬프 미션 진행</p><div class="place">3학년 건물 교실 및 본관</div></div></article>
+      <article class="event"><div class="event-time">14:00 – 14:20</div><div><h3>정리 및 이동</h3><p>부스 정리 후 초암관으로 이동</p><div class="place">각 부스 → 초암관</div></div></article>
+      <article class="event"><div class="event-time">14:20 – 14:40</div><div><h3>프로그램 1 · 장기자랑</h3><p>학생 장기자랑 공연 · 막간 퀴즈쇼와 미니게임</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">14:40 – 14:50</div><div><h3>공연 준비</h3><p>복면가왕 무대 및 장비 준비</p><div class="place">초암관</div></div></article>
+      <article class="event key"><div class="event-time">14:50 – 15:30</div><div><h3>프로그램 2 · 복면가왕</h3><p>6강 · 준결승 · 결승 및 실시간 관객 투표</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">15:30 – 15:40</div><div><h3>휴식</h3><p>휴식 및 찬조 공연 준비</p><div class="place">초암관</div></div></article>
+      <article class="event key"><div class="event-time">15:40 – 17:20</div><div><h3>찬조 공연</h3><p>락키카 · beso:reboot · 뮤즈 · 비아워 · NSP</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">17:20 – 17:30</div><div><h3>시상 및 폐회식</h3><p>시상과 폐회, 이어서 정리정돈</p><div class="place">초암관 및 교내</div></div></article>
+    </div>
+  </section>
+
+  <section id="booths" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">EXPLORE MIRJE</div><h1>부스 안내</h1><p>12:00 – 14:00 · 학급 부스는 3학년 건물, 동아리 부스는 본관입니다.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-booth-tab="all" onclick="setBoothTab('all')">전체</button>
+      <button class="tab" data-booth-tab="class" onclick="setBoothTab('class')">학급</button>
+      <button class="tab" data-booth-tab="student" onclick="setBoothTab('student')">학생자치회</button>
+      <button class="tab" data-booth-tab="univ" onclick="setBoothTab('univ')">대학 진로체험</button>
+      <button class="tab" data-booth-tab="club" onclick="setBoothTab('club')">동아리</button>
+    </div>
+    <div class="tools"><input id="boothSearch" class="search" type="search" placeholder="부스명, 체험 내용, 장소 검색" oninput="renderBooths()" aria-label="부스 검색"/><span id="boothCount" class="tag">전체 부스</span></div>
+    <div id="boothGrid" class="booth-grid"></div>
+  </section>
+
+  <section id="program" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">ON THE STAGE</div><h1>공연</h1><p>초암관에서 이어지는 오후 무대 · 사회는 학생자치회가 맡습니다.</p></div>
+
+    <h2 class="subhead">프로그램 1 · 장기자랑 (14:20 – 14:40)</h2>
+    <div class="stage">
+      <article class="act"><div class="t">1</div><div><h4>크리스마스니까</h4><p>10504 김윤우 · 10510 박은성 · 10520 정서우 · 10524 한예담</p></div><span class="dur">노래</span></article>
+      <article class="act"><div class="t">2</div><div><h4>비트박스</h4><p>10408 박재빈</p></div><span class="dur">비트박스</span></article>
+    </div>
+    <div class="location-note">막간에는 퀴즈쇼와 미니게임이 이어집니다. 정답자와 게임 성공자에게 문화상품권 5천원권을 드려요.</div>
+
+    <h2 class="subhead">프로그램 2 · 복면가왕 (14:50 – 15:30)</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>순서</th><th>시간</th><th>운영 내용</th></tr>
+        <tr><td>1</td><td>14:50 – 15:05</td><td>복면가왕 6강</td></tr>
+        <tr><td>2</td><td>15:05 – 15:20</td><td>복면가왕 준결승</td></tr>
+        <tr><td>3</td><td>15:20 – 15:30</td><td>복면가왕 결승 및 투표</td></tr>
+      </table>
+    </div>
+    <div class="stage" style="margin-top:12px">
+      <article class="act"><div class="t">20108</div><div><h4>박영후</h4><p>몽카호텔</p></div><span class="dur">참가자</span></article>
+      <article class="act"><div class="t">10520</div><div><h4>정서우</h4><p>황금빛구이</p></div><span class="dur">참가자</span></article>
+      <article class="act"><div class="t">10716</div><div><h4>안지후</h4><p>마시마로</p></div><span class="dur">참가자</span></article>
+      <article class="act"><div class="t">10504</div><div><h4>김윤우</h4><p>전일고 낭만주의자</p></div><span class="dur">참가자</span></article>
+      <article class="act"><div class="t">20110</div><div><h4>박주현</h4><p>팔레트</p></div><span class="dur">참가자</span></article>
+      <article class="act"><div class="t">20918</div><div><h4>채주훈</h4><p>효남</p></div><span class="dur">참가자</span></article>
+    </div>
+    <div class="location-note">심사위원 5명에게 각각 10표의 투표권이 주어지고, 실시간 관객 투표 결과를 합산해 승패를 정합니다. 패배한 참가자는 가면을 벗고 정체를 공개해요.</div>
+
+    <h2 class="subhead">찬조 공연 (15:40 – 17:20)</h2>
+    <div class="stage">
+      <article class="act"><div class="t">15:40 – 16:00</div><div><h4>락키카</h4><p>밴드 · 5명</p></div><span class="dur">20분</span></article>
+      <article class="act"><div class="t">16:05 – 16:25</div><div><h4>beso : reboot</h4><p>밴드 · 6명</p></div><span class="dur">20분</span></article>
+      <article class="act"><div class="t">16:30 – 16:40</div><div><h4>뮤즈</h4><p>댄스 · 6명</p></div><span class="dur">10분</span></article>
+      <article class="act"><div class="t">16:45 – 17:05</div><div><h4>비아워</h4><p>댄스 · 9명</p></div><span class="dur">15분</span></article>
+      <article class="act"><div class="t">17:05 – 17:20</div><div><h4>NSP</h4><p>댄스 · 7명</p></div><span class="dur">15분</span></article>
+    </div>
+    <div class="location-note">무대 전환과 준비를 위해 팀 사이에 5~10분의 시간이 있습니다. 공연 중에는 무대 주변 이동을 자제하고 관객석에서 함께해 주세요.</div>
+  </section>
+
+  <section id="locations" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">FIND YOUR PLACE</div><h1>장소 안내</h1><p>부스는 3학년 건물(학급·대학·학생자치회)과 본관(동아리)에서 열립니다.</p></div>
+    <div class="location-groups">
+      <article class="location-card"><h3>3학년 건물 · 1~4반</h3><ul>
+        <li><b>3-1</b> — 우석대 조리제과제빵학부(와플) · 식품영양학과(립밤)</li>
+        <li><b>3-2</b> — 전주비전대 방사선과(초음파) · 물리치료학과(테이핑)</li>
+        <li><b>3-3</b> — 전주비전대 K뷰티융합학과(퍼퓸)</li>
+        <li><b>3-4</b> — 기전전문대 SNS영상디자인과 · 운동재활과</li>
+      </ul></article>
+      <article class="location-card"><h3>3학년 건물 · 5~10반</h3><ul>
+        <li><b>3-5</b> — 1학년 2반 · 보드게임카페</li>
+        <li><b>3-6</b> — 1학년 3반 · 대결 노래방</li>
+        <li><b>3-7</b> — 1학년 4반 · 귀신의집 방탈출</li>
+        <li><b>3-8</b> — 2학년 2반 · 노래방</li>
+        <li><b>3-9</b> — 2학년 9반 · 감각차단 폭탄 해체</li>
+        <li><b>3-10</b> — 2학년 10반 · 롤체 대회, 스모어 쿠키</li>
+      </ul></article>
+      <article class="location-card"><h3>본관</h3><ul>
+        <li><b>물리토론실</b> — 다빈치코드 · 간이전동기 제작</li>
+        <li><b>2-4</b> — 중국문화탐구반 · 전시 및 문화 체험</li>
+        <li><b>위클래스 학생공감상담실</b> — 솔리언심리연구또래상담</li>
+        <li><b>1-6</b> — 교육동이 · 크리스마스 편지쓰기</li>
+        <li><b>정보실</b> — 텐서 · 게임 체험</li>
+      </ul></article>
+      <article class="location-card"><h3>그 밖의 장소</h3><ul>
+        <li><b>수업분석실</b> — 부스 중앙본부(스탬프 배부·상품 수령)</li>
+        <li><b>과학동 1층 현관</b> — 소울플레이 버스킹</li>
+        <li><b>초암관</b> — 장기자랑, 복면가왕, 찬조 공연, 시상·폐회식</li>
+      </ul></article>
+    </div>
+    <div class="location-note"><b>📌 스탬프는 어디서 받나요?</b><br>3학년 건물 <b>수업분석실</b>의 부스 중앙본부에서 스탬프를 배부합니다. 학급·학생자치회·대학·동아리 부스를 돌며 7개 이상 모으면 중앙본부에서 상품을 받을 수 있어요.</div>
+    <div class="location-note"><b>🚶 이동 안내</b><br>12:00 – 14:00 부스 운영 중에는 <b>학생 외출이 금지</b>됩니다. 14:00부터 부스를 정리하고 초암관으로 이동하니, 시간에 맞춰 여유롭게 움직여 주세요.</div>
+  </section>
+
+  <section id="notice" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">SAFE FESTIVAL</div><h1>안전·유의사항</h1><p>모두가 즐겁고 안전한 미르제를 위해 함께 지켜 주세요.</p></div>
+    <div class="rules">
+      <article class="rule"><div class="symbol">🚷</div><h3>출입과 이동</h3><ul>
+        <li><b>12:00 – 14:00 학생 외출 금지</b> — 부스 운영 시간에는 교외로 나갈 수 없습니다.</li>
+        <li>외부인 출입은 <b>14:00 – 17:50</b>까지만 허용되며, <b>학생만</b> 입장할 수 있습니다.</li>
+        <li>복도와 계단에서는 뛰지 말고 천천히 이동해 주세요.</li>
+      </ul></article>
+      <article class="rule"><div class="symbol">⚠️</div><h3>위험지역</h3><ul>
+        <li><b>본관</b>, <b>식생활관 이동 통로</b>, <b>주차장·홍산 경계면</b>은 위험지역으로 관리합니다.</li>
+        <li>무단 외출과 흡연을 단속하니 각별히 주의해 주세요.</li>
+        <li>출입이 제한된 장소에는 들어가지 마세요.</li>
+      </ul></article>
+      <article class="rule"><div class="symbol">🛡️</div><h3>안전한 관람</h3><ul>
+        <li>공연 중에는 관객석에서 관람하고 자기 자리를 지켜 주세요.</li>
+        <li>무대 주변과 계단의 불필요한 이동은 자제해 주세요.</li>
+        <li>안전사고나 응급상황이 생기면 즉시 가까운 선생님께 알려 주세요.</li>
+      </ul></article>
+    </div>
+
+    <h2 class="subhead">안전지도 배치 (교직원)</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>시간</th><th>정문</th><th>후문</th><th>홍산 경계면</th></tr>
+        <tr><td>12:00 – 14:00</td><td>정주하</td><td>옹기현</td><td>이위영</td></tr>
+        <tr><td>14:00 – 15:00</td><td>인성인권부</td><td>인성인권부</td><td>인성인권부</td></tr>
+        <tr><td>15:00 – 16:00</td><td>정주하</td><td>주인환</td><td>인성인권부</td></tr>
+        <tr><td>16:00 – 17:00</td><td>이예근 · 이은희</td><td>이위영 · 박유진</td><td>인성인권부</td></tr>
+        <tr><td>17:00 –</td><td>정주하</td><td>인성인권부</td><td>인성인권부</td></tr>
+      </table>
+    </div>
+
+    <h2 class="subhead">이용 안내</h2>
+    <div class="rules">
+      <article class="rule"><div class="symbol">🍽️</div><h3>급식</h3><ul><li>중식은 <b>11:30</b>부터 시작합니다.</li><li>학년별 안내에 따라 질서 있게 이용해 주세요.</li></ul></article>
+      <article class="rule"><div class="symbol">♻️</div><h3>정리정돈</h3><ul><li>행사 종료 후 각 부스와 공연장 주변을 정리합니다.</li><li>사용한 공간은 원상 복구해 주세요.</li><li>시설물 이상이 있으면 담당 선생님께 알려 주세요.</li></ul></article>
+      <article class="rule"><div class="symbol">🎒</div><h3>분실물</h3><ul><li>분실물은 가까운 선생님이나 진행요원에게 문의하세요.</li><li>귀중품은 소지에 주의해 주세요.</li><li>발견한 물건은 진행요원에게 전달해 주세요.</li></ul></article>
+    </div>
+  </section>
+
+  <footer class="footer"><span>© 전일고등학교 · 제26회 미르제</span><span>2026학년도 미르제 운영계획서 기반 안내 페이지</span></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const booths = [
+  {type:'class',name:'보드게임카페',activity:'여러 보드게임을 준비해 함께 즐기는 카페형 부스',location:'3학년 건물 3-5',host:'1학년 2반'},
+  {type:'class',name:'대결 노래방',activity:'친구와 노래 실력을 겨루는 대결형 노래방',location:'3학년 건물 3-6',host:'1학년 3반'},
+  {type:'class',name:'귀신의집 방탈출',activity:'크리스마스 분위기의 공포 방탈출 체험',location:'3학년 건물 3-7',host:'1학년 4반'},
+  {type:'class',name:'노래방',activity:'자유롭게 노래를 부르는 학급 노래방',location:'3학년 건물 3-8',host:'2학년 2반'},
+  {type:'class',name:'감각차단 폭탄 해체',activity:'감각을 차단한 상태에서 제한 시간 안에 미션을 수행',location:'3학년 건물 3-9',host:'2학년 9반'},
+  {type:'class',name:'롤체 대회 · 스모어 쿠키',activity:'롤토체스 미니 대회와 스모어 쿠키 만들기',location:'3학년 건물 3-10',host:'2학년 10반'},
+
+  {type:'student',name:'길거리 수학 챌린지',activity:'전자칠판에 제시된 문제를 현장에서 직접 풀이 · 상품 지급',location:'3학년 건물 내 교실',host:'학생자치회'},
+  {type:'student',name:'부스 중앙본부',activity:'스탬프 배부와 축제 운영 안내 · 7개 이상 모으면 간식 꾸러미 지급',location:'수업분석실',host:'학생자치회'},
+
+  {type:'univ',name:'조리제과제빵학부',activity:'호텔 셰프 및 파티셰 직무체험 · 생크림 와플 만들기',location:'3학년 건물 3-1',host:'우석대'},
+  {type:'univ',name:'식품영양학과',activity:'식품의 무한변신 활용법 · 립밤 만들기',location:'3학년 건물 3-1',host:'우석대'},
+  {type:'univ',name:'방사선과',activity:'초음파 검사 체험',location:'3학년 건물 3-2',host:'전주비전대'},
+  {type:'univ',name:'물리치료학과',activity:'스포츠 테이핑 체험',location:'3학년 건물 3-2',host:'전주비전대'},
+  {type:'univ',name:'K뷰티융합학과',activity:'퍼퓸 만들기 체험',location:'3학년 건물 3-3',host:'전주비전대'},
+  {type:'univ',name:'SNS영상디자인과',activity:'합성의고수 · 합성사진 촬영 체험',location:'3학년 건물 3-4',host:'기전전문대'},
+  {type:'univ',name:'운동재활과',activity:'모션탭을 활용한 순발력 테스트',location:'3학년 건물 3-4',host:'기전전문대'},
+
+  {type:'club',name:'다빈치코드',activity:'간이전동기 제작 활동 및 이벤트 활동',location:'물리토론실',host:'동아리'},
+  {type:'club',name:'중국문화탐구반',activity:'동아리 활동 결과물 전시 · 중국 전통예술 체험과 음식 시식',location:'2-4',host:'동아리'},
+  {type:'club',name:'솔리언심리연구또래상담',activity:'생명존중 테이블 방탈출 · 공감과 도움 요청의 중요성 체험',location:'위클래스 학생공감상담실',host:'동아리'},
+  {type:'club',name:'교육동이',activity:'선생님과 학생 간 크리스마스·새해 편지쓰기',location:'1-6',host:'동아리'},
+  {type:'club',name:'소울플레이',activity:'소울플레이와 함께 즐기는 버스킹',location:'과학동 1층 현관',host:'동아리'},
+  {type:'club',name:'텐서',activity:'동아리에서 개발한 게임 체험 부스 운영',location:'정보실',host:'동아리'}
+];
+const labels={class:'학급',student:'학생자치회',univ:'대학 진로체험',club:'동아리'};
+let currentBoothTab='all';
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(id==='booths')renderBooths();
+  history.replaceState(null,'','#'+id);
+}
+function setBoothTab(tab){
+  currentBoothTab=tab;
+  document.querySelectorAll('[data-booth-tab]').forEach(b=>b.classList.toggle('active',b.dataset.boothTab===tab));
+  renderBooths();
+}
+function renderBooths(){
+  const q=(document.getElementById('boothSearch')?.value||'').trim().toLowerCase();
+  const filtered=booths.filter(b=>(currentBoothTab==='all'||b.type===currentBoothTab)&&[b.name,b.activity,b.location,b.host].join(' ').toLowerCase().includes(q));
+  document.getElementById('boothCount').textContent=filtered.length+'개 부스';
+  const grid=document.getElementById('boothGrid');
+  grid.innerHTML='';
+  if(!filtered.length){grid.innerHTML='<div class="empty">검색 결과가 없습니다. 다른 단어로 검색해 주세요.</div>';return}
+  filtered.forEach(b=>{
+    const card=document.createElement('article');card.className='booth';
+    card.innerHTML='<div class="booth-top"><h3></h3><span class="tag"></span></div><p></p><div class="booth-location">📍 <span></span></div>';
+    card.querySelector('h3').textContent=b.name;
+    card.querySelector('.tag').textContent=labels[b.type];
+    card.querySelector('p').textContent=b.activity;
+    card.querySelector('.booth-location span').textContent=b.location+(b.host?' · '+b.host:'');
+    grid.appendChild(card);
+  });
+}
+function tick(){
+  const el=document.getElementById('countdown');
+  if(!el)return;
+  const target=new Date('2026-12-23T12:00:00+09:00').getTime();
+  const diff=target-Date.now();
+  if(diff<=0){el.innerHTML='<div class="cd-box" style="min-width:auto"><b>D-DAY</b><span>오늘은 미르제</span></div>';return}
+  const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+  const pair=v=>String(v).padStart(2,'0');
+  el.innerHTML='<div class="cd-box"><b>'+d+'</b><span>DAYS</span></div><div class="cd-box"><b>'+pair(h)+'</b><span>HOURS</span></div><div class="cd-box"><b>'+pair(m)+'</b><span>MIN</span></div><div class="cd-box"><b>'+pair(s)+'</b><span>SEC</span></div>';
+}
+renderBooths();
+tick();setInterval(tick,1000);
+if(location.hash){const id=location.hash.slice(1);if(document.getElementById(id))showPage(id)}
+</script>
+</body>
+</html>

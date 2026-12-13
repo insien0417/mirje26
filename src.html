@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#741f27" />
+<title>제25회 미르제 | 전일고등학교 축제 안내</title>
+<style>
+  :root{--wine:#76232b;--wine2:#952f38;--wine3:#4c171d;--gold:#d9b66a;--cream:#fff8eb;--paper:#fffdf8;--ink:#2f2422;--muted:#7d6d68;--line:#eadcc9;--soft:#f6eee3;--green:#345b45;--shadow:0 16px 40px rgba(60,25,25,.12)}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:#f5efe7;color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.55}
+  button,input{font:inherit}
+  button{cursor:pointer}
+  .topbar{position:sticky;top:0;z-index:20;background:rgba(76,23,29,.96);backdrop-filter:blur(10px);color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+  .topbar-inner{max-width:1120px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{display:flex;align-items:center;gap:11px;border:0;background:none;color:white;text-align:left;padding:0}
+  .brand-mark{width:38px;height:38px;border:1px solid rgba(217,182,106,.8);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:19px}
+  .brand strong{display:block;font-family:Georgia,serif;letter-spacing:2px;font-size:17px}
+  .brand small{display:block;color:#e7d6c1;font-size:10px;letter-spacing:1.5px}
+  .nav{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+  .nav button{background:transparent;border:1px solid transparent;color:#f8e9d5;padding:8px 12px;border-radius:999px;font-size:13px}
+  .nav button:hover,.nav button.active{border-color:rgba(217,182,106,.65);background:rgba(255,255,255,.1);color:#fff}
+  .wrap{max-width:1120px;margin:auto;padding:26px 22px 60px}
+  .hero{position:relative;overflow:hidden;isolation:isolate;background-color:#4e171e;background-image:linear-gradient(90deg,rgba(44,10,16,.88) 0%,rgba(64,15,22,.76) 42%,rgba(64,15,22,.18) 100%),url("mirje_christmas_tree_bg.png");background-size:cover;background-position:center 54%;color:#fff;border-radius:26px;padding:clamp(30px,6vw,68px);min-height:390px;box-shadow:var(--shadow)}
+  .hero>*:not(.snowfall){position:relative;z-index:2}
+  .snowfall{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;opacity:.78;background-image:radial-gradient(2px 2px at 20px 30px,rgba(255,255,255,.95) 99%,transparent 100%),radial-gradient(2px 2px at 90px 80px,rgba(255,255,255,.82) 99%,transparent 100%),radial-gradient(1.5px 1.5px at 160px 40px,rgba(255,255,255,.9) 99%,transparent 100%),radial-gradient(2.5px 2.5px at 230px 120px,rgba(255,255,255,.8) 99%,transparent 100%),radial-gradient(1.5px 1.5px at 300px 20px,rgba(255,255,255,.85) 99%,transparent 100%);background-size:340px 180px;animation:snowfall 13s linear infinite}
+  .snowfall:before,.snowfall:after{content:"";position:absolute;inset:-100% 0 0;background-image:radial-gradient(2px 2px at 45px 55px,rgba(255,255,255,.8) 99%,transparent 100%),radial-gradient(3px 3px at 130px 125px,rgba(255,255,255,.72) 99%,transparent 100%),radial-gradient(1px 1px at 215px 25px,rgba(255,255,255,.9) 99%,transparent 100%),radial-gradient(2px 2px at 290px 90px,rgba(255,255,255,.75) 99%,transparent 100%);background-size:320px 190px;animation:snowfall 19s linear infinite}
+  .snowfall:after{opacity:.55;transform:scale(1.2);animation-duration:25s;animation-delay:-8s}
+  @keyframes snowfall{from{transform:translateY(-12%)}to{transform:translateY(48%)}}
+  .hero h1{font-family:"Noto Serif KR",Georgia,serif;font-size:clamp(48px,9vw,92px);line-height:1.04;letter-spacing:2px;margin:17px 0 12px;text-shadow:0 3px 18px rgba(0,0,0,.38)}
+  .hero h1 span{display:block;color:#f1dba9;font-style:normal;font-size:.32em;letter-spacing:2px;margin-bottom:12px;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+  .hero:before,.hero:after{content:"✦  ·  ❄  ·  ✧  ·  ❄  ·  ✦";position:absolute;color:rgba(255,240,211,.24);font-size:21px;letter-spacing:15px;white-space:nowrap;z-index:-1}
+  .hero:before{top:22px;right:-25px;transform:rotate(-8deg)}.hero:after{bottom:20px;left:-15px;transform:rotate(7deg)}
+  .eyebrow{color:#e8c982;font-size:12px;letter-spacing:2px;font-weight:700}
+  .hero h1{font-family:Georgia,"Noto Serif KR",serif;font-size:clamp(44px,8vw,82px);line-height:.98;letter-spacing:1px;margin:17px 0 12px}
+  .hero h1 span{display:block;color:#f1dba9;font-style:italic;font-size:.56em;letter-spacing:3px;margin-bottom:12px}
+  .hero p{margin:0;color:#fff4e8;font-size:16px;max-width:580px;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+  .hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+  .pill{border:1px solid rgba(255,231,192,.35);background:rgba(255,255,255,.08);padding:8px 13px;border-radius:999px;font-size:12px;color:#fff4e2}
+  .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+  .btn{border:0;border-radius:999px;padding:12px 18px;font-weight:700;transition:.18s transform,.18s background}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-gold{background:var(--gold);color:#3d2020}.btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:42px 0 17px}
+  .section-head h2{margin:0;font-family:Georgia,"Noto Serif KR",serif;font-size:30px;color:var(--wine3)}
+  .section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+  .quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .quick-card{border:1px solid var(--line);background:var(--paper);border-radius:18px;padding:22px;text-align:left;box-shadow:0 5px 18px rgba(65,30,20,.04);min-height:145px;transition:.2s}
+  .quick-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d5b77b}
+  .quick-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#f5ead8;font-size:22px;margin-bottom:13px}
+  .quick-card strong{display:block;font-size:17px;color:var(--wine3)}.quick-card span:last-child{display:block;color:var(--muted);font-size:12px;margin-top:5px}
+  .notice-strip{margin-top:18px;background:#f2e7d8;border:1px solid #e7d6c0;border-radius:16px;padding:15px 18px;color:#624b3c;font-size:13px;display:flex;gap:10px;align-items:flex-start}
+  .page{display:none;animation:fade .22s ease}.page.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}
+  .page-title{background:linear-gradient(120deg,#fffaf1,#f3e8d9);border:1px solid var(--line);border-radius:20px;padding:25px 28px;margin-bottom:22px}
+  .page-title .eyebrow{color:#9c7132}.page-title h1{margin:5px 0 3px;font-family:Georgia,"Noto Serif KR",serif;color:var(--wine3);font-size:34px}.page-title p{margin:0;color:var(--muted);font-size:14px}
+  .back-home{border:0;background:none;color:var(--wine);font-weight:700;padding:0;margin-bottom:14px}
+  .timeline{display:grid;gap:11px}
+  .event{display:grid;grid-template-columns:120px 1fr;gap:17px;background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:17px 20px;align-items:center}
+  .event-time{font-weight:800;color:var(--wine);font-variant-numeric:tabular-nums}.event h3{margin:0 0 3px;font-size:16px}.event p{margin:0;color:var(--muted);font-size:13px}.event .place{font-size:11px;color:#98733e;margin-top:4px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}.tab{border:1px solid var(--line);background:#fffaf2;color:#72564b;border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700}.tab.active{background:var(--wine);border-color:var(--wine);color:#fff}
+  .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:210px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fffdf9;outline:none}.search:focus{border-color:#b98d48;box-shadow:0 0 0 3px rgba(217,182,106,.18)}
+  .booth-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.booth{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.booth-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.booth h3{margin:0;color:var(--wine3);font-size:17px}.tag{flex:none;background:#f3e8d8;color:#7c572d;border-radius:999px;padding:5px 9px;font-size:10px;font-weight:800}.booth p{margin:10px 0;color:#655650;font-size:13px}.booth-location{display:flex;align-items:center;gap:6px;color:var(--wine);font-size:12px;font-weight:750}.empty{padding:30px;text-align:center;color:var(--muted);background:#fffaf2;border:1px dashed var(--line);border-radius:15px;grid-column:1/-1}
+  .location-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.location-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.location-card h3{margin:0 0 10px;color:var(--wine);font-size:16px}.location-card ul{margin:0;padding-left:18px;color:#655650;font-size:13px}.location-card li{margin:6px 0}.location-note{margin-top:16px;padding:15px;border-radius:14px;background:#f2e7d8;color:#665244;font-size:13px}
+  .guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.guide-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}.guide-card .num{font-family:Georgia,serif;color:#c09a5a;font-size:26px}.guide-card h3{margin:4px 0 7px;color:var(--wine3)}.guide-card p{margin:0;color:#6b5a53;font-size:13px}
+  .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.rule{background:#fffdf8;border:1px solid var(--line);border-radius:16px;padding:20px}.rule .symbol{font-size:26px}.rule h3{margin:8px 0;color:var(--wine3)}.rule ul{margin:0;padding-left:18px;color:#6b5a53;font-size:13px}.rule li{margin:6px 0}
+  .footer{margin-top:42px;border-top:1px solid var(--line);padding:22px 0 0;color:#8a7971;font-size:11px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#3e2825;color:#fff;padding:11px 16px;border-radius:999px;font-size:12px;box-shadow:var(--shadow);display:none;z-index:50}
+  @media(max-width:760px){.topbar-inner{align-items:flex-start;flex-direction:column}.nav{justify-content:flex-start;width:100%;overflow:auto;flex-wrap:nowrap}.nav button{white-space:nowrap}.wrap{padding:16px 14px 40px}.hero{min-height:330px;padding:30px 24px}.quick-grid{grid-template-columns:repeat(2,1fr)}.quick-card{padding:17px;min-height:132px}.booth-grid,.location-groups,.guide-grid{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.event{grid-template-columns:1fr;gap:5px;padding:15px}.event-time{font-size:13px}.section-head h2{font-size:26px}}
+  @media(max-width:390px){.quick-grid{grid-template-columns:1fr}.hero h1{font-size:48px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <button class="brand" onclick="showPage('home')" aria-label="홈으로 이동">
+      <span class="brand-mark">雪</span><span><strong>미르제</strong><small>전일고등학교 축제 안내</small></span>
+    </button>
+    <nav class="nav" aria-label="주요 메뉴">
+      <button class="active" data-page="home" onclick="showPage('home')">홈</button>
+      <button data-page="schedule" onclick="showPage('schedule')">행사 일정</button>
+      <button data-page="booths" onclick="showPage('booths')">부스 안내</button>
+      <button data-page="locations" onclick="showPage('locations')">장소 안내</button>
+      <button data-page="guide" onclick="showPage('guide')">즐기는 방법</button>
+      <button data-page="notice" onclick="showPage('notice')">안전·유의사항</button>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section id="home" class="page active">
+    <div class="hero">
+      <div class="snowfall" aria-hidden="true"></div>
+      <div class="eyebrow">전일고등학교 크리스마스 축제</div>
+      <h1><span>우리의 겨울을 함께 만드는 날</span>미르제</h1>
+      <p>체험과 공연, 웃음과 추억이 모이는 하루.<br>전일고등학교 미르제에서 오늘의 겨울을 특별하게 만들어 보세요.</p>
+      <div class="hero-meta"><span class="pill">📅 2025년 12월 24일 (수)</span><span class="pill">📍 전일고등학교</span><span class="pill">🕘 09:00 – 17:30</span></div>
+      <div class="hero-actions"><button class="btn btn-gold" onclick="showPage('booths')">부스 둘러보기 →</button><button class="btn btn-outline" onclick="showPage('schedule')">오늘의 일정 확인</button></div>
+    </div>
+    <div class="section-head"><div><h2>축제 안내 바로가기</h2><p>원하는 메뉴를 눌러 필요한 정보를 확인하세요.</p></div></div>
+    <div class="quick-grid">
+      <button class="quick-card" onclick="showPage('schedule')"><span class="quick-icon">🕒</span><strong>행사 일정</strong><span>개회식부터 공연과 폐회식까지</span></button>
+      <button class="quick-card" onclick="showPage('booths')"><span class="quick-icon">🎪</span><strong>부스 안내</strong><span>동아리·대학·학생회 부스 찾기</span></button>
+      <button class="quick-card" onclick="showPage('locations')"><span class="quick-icon">📍</span><strong>장소 안내</strong><span>건물과 층별 부스 위치 확인</span></button>
+      <button class="quick-card" onclick="showPage('guide')"><span class="quick-icon">✨</span><strong>미르제 즐기는 법</strong><span>축제를 더 알차게 즐기는 팁</span></button>
+      <button class="quick-card" onclick="showPage('notice')"><span class="quick-icon">🛡️</span><strong>안전·유의사항</strong><span>안전하고 쾌적한 축제를 위한 약속</span></button>
+      <button class="quick-card" onclick="showPage('booths');setBoothTab('all')"><span class="quick-icon">🔎</span><strong>부스 검색</strong><span>이름이나 체험 내용으로 검색하기</span></button>
+    </div>
+    <div class="notice-strip"><span>❄️</span><div><strong>안내</strong><br>이 페이지는 첨부된 「제25회 미르제 운영계획서」를 바탕으로 만든 안내 시안입니다. 행사 당일 운영 내용이나 장소가 변경될 수 있으니 현장 안내도 함께 확인해 주세요.</div></div>
+  </section>
+
+  <section id="schedule" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">TODAY'S PROGRAM</div><h1>행사 일정</h1><p>개회식부터 폐회식까지, 미르제의 하루를 확인하세요.</p></div>
+    <div class="timeline">
+      <article class="event"><div class="event-time">09:00 – 09:10</div><div><h3>개회식</h3><p>개회 선언 및 축제의 시작</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">09:10 – 09:30</div><div><h3>축사</h3><p>이사장님, 교장선생님, 총동문회장, 운영위원장 축사</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">09:30 – 09:40</div><div><h3>축전 영상</h3><p>방송부 영상 상영</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">09:40 – 09:50</div><div><h3>개회 공연</h3><p>소울플레이 공연</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">09:50 – 12:00</div><div><h3>동아리·학과진로체험·학생회 부스</h3><p>다양한 체험 부스를 자유롭게 둘러보세요.</p><div class="place">본관·신관·과학동·기숙사동·초암관 등</div></div></article>
+      <article class="event"><div class="event-time">12:00 – 13:00</div><div><h3>점심식사</h3><p>학년별 안내에 따라 식사해 주세요.</p><div class="place">급식실</div></div></article>
+      <article class="event"><div class="event-time">13:00 – 14:10</div><div><h3>e스포츠 대항전</h3><p>결승 경기 및 시상식</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">14:10 – 14:30</div><div><h3>학생회 공연</h3><p>1학년·2학년 학생회 공연</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">14:30 – 14:40</div><div><h3>미니 퀴즈</h3><p>관객과 함께하는 퀴즈 프로그램</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">14:40 – 15:00</div><div><h3>밴드부 공연</h3><p>전일고 밴드부 무대</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">15:00 – 15:40</div><div><h3>장기자랑·미니게임</h3><p>학생들의 재능과 끼를 만나는 시간</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">15:40 – 17:00</div><div><h3>찬조 공연 및 경품 추첨</h3><p>초청 공연과 경품 이벤트</p><div class="place">초암관</div></div></article>
+      <article class="event"><div class="event-time">17:00 – 17:30</div><div><h3>장기자랑 시상·폐회식 및 정리</h3><p>축제 마무리와 정리정돈</p><div class="place">초암관 및 학교 각 장소</div></div></article>
+    </div>
+  </section>
+
+  <section id="booths" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">EXPLORE MIRJE</div><h1>부스 안내</h1><p>체험하고 싶은 부스를 찾아 위치와 활동 내용을 확인하세요.</p></div>
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-booth-tab="all" onclick="setBoothTab('all')">전체</button>
+      <button class="tab" data-booth-tab="club" onclick="setBoothTab('club')">동아리</button>
+      <button class="tab" data-booth-tab="university" onclick="setBoothTab('university')">대학 진로체험</button>
+      <button class="tab" data-booth-tab="student" onclick="setBoothTab('student')">학생회</button>
+    </div>
+    <div class="tools"><input id="boothSearch" class="search" type="search" placeholder="부스명, 체험 내용, 장소 검색" oninput="renderBooths()" aria-label="부스 검색"/><span id="boothCount" class="tag">전체 21개</span></div>
+    <div id="boothGrid" class="booth-grid"></div>
+  </section>
+
+  <section id="locations" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">FIND YOUR PLACE</div><h1>장소 안내</h1><p>건물과 층을 기준으로 부스 위치를 모았습니다. 부스 이름으로 찾아보세요.</p></div>
+    <div class="location-groups">
+      <article class="location-card"><h3>과학동</h3><ul><li><b>1층 현관</b> — 소울플레이 버스킹</li><li><b>2층 생물실</b> — 개시코돈: DNA 추출</li><li><b>3층 물리학실험실·물리학토론실</b> — 다빈치코드: 아두이노·투석기·자동차 레이싱</li></ul></article>
+      <article class="location-card"><h3>본관</h3><ul><li><b>2층 토론학습실</b> — 교육동이</li><li><b>2층 1학년 홈베이스</b> — 중국문화탐구반</li><li><b>3층 WEE클래스실</b> — 솔리언 심리연구 또래상담</li></ul></article>
+      <article class="location-card"><h3>신관</h3><ul><li><b>2-1</b> — 전일 핫초코</li><li><b>2-2</b> — 전일 짐(GYM)</li><li><b>2-3 또는 수업분석실</b> — 길거리 수학 챌린지</li><li><b>2-5</b> — 원예산업학과</li><li><b>2-6</b> — 가족아동복지학과</li><li><b>2-7·2-8</b> — 호텔외식조리학과, 스포츠지도학과, 간호학과</li><li><b>2-9</b> — 작업치료학과, 운동처방학과</li><li><b>2-10·공용교실</b> — 전기공학과, 물리치료학과, 응급구조학과</li></ul></article>
+      <article class="location-card"><h3>기숙사동·초암관·운동장</h3><ul><li><b>기숙사동 3층 컴퓨터실</b> — 프로그래밍 동아리</li><li><b>초암관 체육실</b> — 피닉스 3점슛 컨테스트</li><li><b>초암관</b> — 개회식, e스포츠, 학생회·밴드 공연, 장기자랑</li><li><b>운동장</b> — 학교폭력예방 부스</li></ul></article>
+    </div>
+    <div class="location-note"><b>📌 위치를 찾기 어렵다면?</b><br>가까운 선생님이나 학생회·축제준비위원회 진행요원에게 문의해 주세요. 건물 이동 시 복도와 계단에서 뛰지 말고 안전하게 이동해 주세요.</div>
+  </section>
+
+  <section id="guide" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">MAKE THE MOST OF IT</div><h1>미르제를 즐기는 방법</h1><p>친구들과 함께 오늘 하루를 더 특별하게 만들어 보세요.</p></div>
+    <div class="guide-grid">
+      <article class="guide-card"><div class="num">01</div><h3>망설이지 말고 부스로!</h3><p>동아리와 학과 진로체험, 학생회 부스를 돌아보며 평소 접하기 어려웠던 다양한 활동을 경험해 보세요.</p></article>
+      <article class="guide-card"><div class="num">02</div><h3>친구와 함께 새로운 경험!</h3><p>혼자보다 함께하면 더 즐거운 체험이 많아요. 친구들과 부스를 골라 미르제만의 추억을 만들어 보세요.</p></article>
+      <article class="guide-card"><div class="num">03</div><h3>무대에 마음껏 호응하기!</h3><p>장기자랑과 학생회·밴드 공연, 찬조 공연을 즐겨 보세요. 박수와 응원으로 무대를 함께 완성해 주세요.</p></article>
+      <article class="guide-card"><div class="num">04</div><h3>오늘의 순간을 기록하기!</h3><p>친구들과 사진을 찍고, 축제에서 만난 재미있는 순간을 오래 기억할 수 있도록 남겨 보세요.</p></article>
+      <article class="guide-card"><div class="num">05</div><h3>마지막까지 함께하기!</h3><p>공연과 이벤트, 경품 추첨까지 준비되어 있어요. 마지막 프로그램까지 함께하며 미르제를 즐겨 보세요.</p></article>
+    </div>
+    <div class="notice-strip"><span>🎄</span><div><strong>MAKE YOUR OWN MEMORIES</strong><br>오늘 하루, 전일고에서만 만들 수 있는 특별한 추억을 완성해 보세요!</div></div>
+  </section>
+
+  <section id="notice" class="page">
+    <button class="back-home" onclick="showPage('home')">← 홈으로</button>
+    <div class="page-title"><div class="eyebrow">FESTIVAL NOTICE</div><h1>안전·유의사항</h1><p>모두가 즐겁고 안전한 미르제를 위해 함께 지켜 주세요.</p></div>
+    <div class="rules">
+      <article class="rule"><div class="symbol">🔎</div><h3>분실물 안내</h3><ul><li>소지품을 잃어버렸다면 가까운 선생님이나 학생회 진행요원에게 문의해 주세요.</li><li>분실물을 발견하면 선생님 또는 진행요원에게 전달해 주세요.</li><li>귀중품은 분실하지 않도록 주의해 주세요.</li></ul></article>
+      <article class="rule"><div class="symbol">♻️</div><h3>깨끗한 축제 만들기</h3><ul><li>쓰레기는 지정된 쓰레기통에 버려 주세요.</li><li>부스와 공연장 주변을 깨끗하게 이용해 주세요.</li><li>행사가 끝난 뒤에는 주변 정리에도 함께해 주세요.</li></ul></article>
+      <article class="rule"><div class="symbol">🛡️</div><h3>안전한 축제 즐기기</h3><ul><li>복도와 계단에서는 뛰거나 밀지 말고 천천히 이동해 주세요.</li><li>선생님과 진행요원의 안내에 따라 주세요.</li><li>출입이 제한된 장소에는 들어가지 마세요.</li><li>운영계획에 따라 무단 외출은 금지됩니다.</li></ul></article>
+    </div>
+    <div class="location-note"><b>🚨 도움이 필요할 때</b><br>불편하거나 위험한 상황을 발견하면 가까운 교직원 또는 학생회·축제준비위원회 진행요원에게 즉시 알려 주세요.</div>
+  </section>
+
+  <footer class="footer"><span>© 전일고등학교 · 미르제 축제 안내</span><span>제25회 미르제 운영계획서 기반 안내 시안</span></footer>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const booths = [
+  {type:'club',name:'개시코돈',activity:'나의 DNA 추출하기',location:'과학동 2층 생물실'},
+  {type:'club',name:'다빈치코드',activity:'아두이노 공성전 투석기 체험 · 자동차 레이싱 대회',location:'과학동 3층 물리학실험실·물리학토론실'},
+  {type:'club',name:'프로그래밍 동아리',activity:'학생들이 직접 프로그래밍으로 만든 게임 체험',location:'기숙사동 3층 컴퓨터실'},
+  {type:'club',name:'교육동이',activity:'교육 활동 생각 나누기 · 오락실 게임을 통한 우정 쌓기',location:'본관 2층 토론학습실'},
+  {type:'club',name:'중국문화탐구반',activity:'전일 차이나타운 - 중국을 즐기자!',location:'본관 2층 1학년 홈베이스'},
+  {type:'club',name:'솔리언 심리연구 또래상담',activity:'타로카드로 내 마음 처방 · 친구야 네 마음이 보여!',location:'본관 3층 WEE클래스실'},
+  {type:'club',name:'피닉스',activity:'3점슛 컨테스트',location:'초암관 체육실'},
+  {type:'club',name:'소울플레이',activity:'소울플레이와 함께 즐기는 버스킹',location:'과학동 1층 현관'},
+  {type:'university',name:'원예산업학과',activity:'크리스마스 나만의 꽃다발 만들기',location:'신관 2-5'},
+  {type:'university',name:'가족아동복지학과',activity:'나만의 풍선아트 만들기',location:'신관 2-6'},
+  {type:'university',name:'호텔외식조리학과',activity:'디저트 만들기 및 플레이팅 체험',location:'신관 2-7·2-8'},
+  {type:'university',name:'스포츠지도학과',activity:'스포츠테이핑 체험',location:'신관 2-7·2-8'},
+  {type:'university',name:'간호학과',activity:'혈압 및 혈당 체크 체험',location:'신관 2-7·2-8'},
+  {type:'university',name:'작업치료학과',activity:'바디 체크 체험',location:'신관 2-9'},
+  {type:'university',name:'운동처방학과',activity:'운동처방 맛보기(테이핑·스트레칭)',location:'신관 2-9'},
+  {type:'university',name:'전기공학과',activity:'내가 미래의 드론 파일럿',location:'신관 2-10·공용교실'},
+  {type:'university',name:'물리치료학과',activity:'슬링을 이용한 교정 운동',location:'신관 2-10·공용교실'},
+  {type:'university',name:'응급구조학과',activity:'응급구조사 체험',location:'신관 2-10·공용교실'},
+  {type:'student',name:'전일 핫초코',activity:'핫초코 컵을 가지고 온 선착순 150명에게 학교 로고 키링 증정',location:'신관 2-1'},
+  {type:'student',name:'전일 짐(GYM)',activity:'이두컬 · 푸쉬업 챌린지',location:'신관 2-2'},
+  {type:'student',name:'길거리 수학 챌린지',activity:'지원자를 받아 실시간으로 수학 문제 풀기 챌린지',location:'신관 2-3 또는 수업분석실'}
+];
+let currentBoothTab='all';
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='booths')renderBooths()}
+function setBoothTab(tab){currentBoothTab=tab;document.querySelectorAll('[data-booth-tab]').forEach(b=>b.classList.toggle('active',b.dataset.boothTab===tab));renderBooths()}
+function renderBooths(){const q=(document.getElementById('boothSearch')?.value||'').trim().toLowerCase();const filtered=booths.filter(b=>(currentBoothTab==='all'||b.type===currentBoothTab)&&[b.name,b.activity,b.location].join(' ').toLowerCase().includes(q));const labels={club:'동아리',university:'대학 진로체험',student:'학생회'};document.getElementById('boothCount').textContent=`${filtered.length}개 부스`;const grid=document.getElementById('boothGrid');grid.innerHTML='';if(!filtered.length){grid.innerHTML='<div class="empty">검색 결과가 없습니다. 다른 단어로 검색해 주세요.</div>';return}filtered.forEach(b=>{const card=document.createElement('article');card.className='booth';card.innerHTML=`<div class="booth-top"><h3></h3><span class="tag"></span></div><p></p><div class="booth-location">📍 <span></span></div>`;card.querySelector('h3').textContent=b.name;card.querySelector('.tag').textContent=labels[b.type];card.querySelector('p').textContent=b.activity;card.querySelector('.booth-location span').textContent=b.location;grid.appendChild(card)})}
+// Start with all booths ready for the first visit.
+renderBooths();
+</script>
+</body>
+</html>
